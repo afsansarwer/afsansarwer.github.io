@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 nav: true
 nav_order: 1
-description: Bacterial genomes, mobile resistance genes, and microbiology in Bangladesh.
+description: "Explore Afsan Sarwer’s research in bacterial genomics, antimicrobial resistance, plasmids, mobile genetic elements, One Health and the ChromoPlas workflow."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">

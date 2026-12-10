@@ -4,7 +4,7 @@ title: Moments
 permalink: /moments/
 nav: true
 nav_order: 3
-description: Conferences, fieldwork, and memories with the MTR Lab team.
+description: "Afsan Sarwer’s academic conferences, poster awards, microbiology laboratory work and fieldwork with the MTR Lab at Bangladesh Agricultural University."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">

@@ -4,7 +4,7 @@ title: Activities
 permalink: /activities/
 nav: true
 nav_order: 4
-description: Extracurricular activities, leadership, memberships, certifications, and training.
+description: "Academic memberships, veterinary credentials, leadership, community engagement and professional development of Afsan Sarwer, DVM, MS."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">

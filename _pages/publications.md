@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 nav: true
 nav_order: 2
-description: Peer-reviewed articles, research contributions, and conference presentations.
+description: "Peer-reviewed publications and conference presentations by Afsan Sarwer on microbial genomics, antibiotic resistance and veterinary microbiology."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">

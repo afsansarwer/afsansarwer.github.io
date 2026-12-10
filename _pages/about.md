@@ -3,6 +3,7 @@ layout: about
 title: Profile
 permalink: /
 subtitle: DVM · MS in Microbiology · Bangladesh Agricultural University
+description: "Afsan Sarwer, DVM, MS in Microbiology (BAU), researches microbial genomics, antimicrobial resistance (AMR), plasmid biology and bioinformatics in Bangladesh."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">
@@ -11,7 +12,7 @@ subtitle: DVM · MS in Microbiology · Bangladesh Agricultural University
   <div>
     <p class="academic-eyebrow">Microbial genomics &amp; antimicrobial resistance</p>
     <p class="academic-lead">I study antibiotic resistance in bacteria from animals, food, and their environments in Bangladesh.</p>
-    <p>I am a veterinarian and microbiology researcher. I completed my MS in Microbiology at Bangladesh Agricultural University in October 2026 and work as a Research Assistant in the MTR Lab. My work combines bacterial culture and molecular testing with whole-genome sequence analysis.</p>
+    <p>I am a veterinarian and microbiology researcher working in antimicrobial resistance (AMR) and microbial bioinformatics. I completed my MS in Microbiology at Bangladesh Agricultural University in October 2026 and work as a Research Assistant in the MTR Lab. My work combines bacterial culture and molecular testing with whole-genome sequence analysis.</p>
     <p>I want to understand how resistance genes move between bacterial populations, particularly through plasmids and other mobile genetic elements. I am seeking PhD opportunities in microbial genomics, bacterial evolution, and antimicrobial resistance.</p>
     <div class="academic-links">
       <a class="academic-button" href="{{ '/research/' | relative_url }}">Explore my research</a>
@@ -23,7 +24,7 @@ subtitle: DVM · MS in Microbiology · Bangladesh Agricultural University
   </div>
   <div class="academic-profile-media">
   <figure class="academic-portrait">
-    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Afsan Sarwer" decoding="async">
+    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Afsan Sarwer, DVM, MS in Microbiology" decoding="async">
   </figure>
 
 </div>
@@ -178,3 +179,65 @@ subtitle: DVM · MS in Microbiology · Bangladesh Agricultural University
   <p>I would like to investigate bacterial evolution, plasmid-mediated resistance, and genomic epidemiology through doctoral research. I am interested in projects that connect genomic patterns with microbiological evidence.</p>
   <p><a href="mailto:afsan.1901154@bau.edu.bd">afsan.1901154@bau.edu.bd</a></p>
 </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://afsansarwer.github.io/#website",
+      "url": "https://afsansarwer.github.io/",
+      "name": "Afsan Sarwer",
+      "description": "Afsan Sarwer, DVM, MS in Microbiology (BAU), researches microbial genomics, antimicrobial resistance (AMR), plasmid biology and bioinformatics in Bangladesh.",
+      "publisher": {
+        "@id": "https://afsansarwer.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://afsansarwer.github.io/#profile",
+      "url": "https://afsansarwer.github.io/",
+      "name": "Afsan Sarwer | Microbial Genomics and Antimicrobial Resistance",
+      "description": "Afsan Sarwer, DVM, MS in Microbiology (BAU), researches microbial genomics, antimicrobial resistance (AMR), plasmid biology and bioinformatics in Bangladesh.",
+      "isPartOf": {
+        "@id": "https://afsansarwer.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://afsansarwer.github.io/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://afsansarwer.github.io/#person",
+      "name": "Afsan Sarwer",
+      "url": "https://afsansarwer.github.io/",
+      "image": "https://afsansarwer.github.io/assets/img/prof_pic.jpg",
+      "jobTitle": "Microbiology Research Assistant",
+      "description": "Afsan Sarwer, DVM, MS in Microbiology (BAU), researches microbial genomics, antimicrobial resistance (AMR), plasmid biology and bioinformatics in Bangladesh.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Bangladesh Agricultural University",
+        "url": "https://bau.edu.bd/"
+      },
+      "knowsAbout": [
+        "Microbiology",
+        "Veterinary medicine",
+        "Microbial genomics",
+        "Antimicrobial resistance",
+        "Bioinformatics",
+        "Bacterial genomics",
+        "Plasmid biology",
+        "Mobile genetic elements",
+        "Genomic epidemiology",
+        "One Health"
+      ],
+      "sameAs": [
+        "https://github.com/afsansarwer",
+        "https://www.linkedin.com/in/afsansarwer/",
+        "https://orcid.org/0009-0004-5089-3975"
+      ]
+    }
+  ]
+}
+</script>
